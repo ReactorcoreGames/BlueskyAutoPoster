@@ -1,4 +1,63 @@
-title,url,hashtags
+title,url,hashtags,thumb,featured
+xBRRC Batch Upscaler: Upscale whole folders of pixel art from 2x to 16x with smooth and crisp edges,https://reactorcore.itch.io/xbrrc-batch-upscaler,#pixelart #upscaler #gamedev #tools #indiedev,thumbs/xbrrc.jpg,9
+Wall to Wall: Doom II vanilla texture replacer megapack for a fresh look on every map,https://reactorcore.itch.io/wall-to-wall,#doom #doom2 #textures #modding #retro
+Planet X Surface Generator: Generate ultra detailed pixel art planets for your projects,https://reactorcore.itch.io/planet-x-surface-generator,#pixelart #procedural #planets #gamedev #generator,thumbs/planetx.jpg,1
+Phonon Batch Transcriber: Offline batch speech-to-text with speaker labels,https://reactorcore.itch.io/phonon-batch-transcriber,#speechtotext #offline #transcription #productivity #tools,thumbs/phonon.jpg,
+Audio Folder Unifier: Make a whole folder of audio sound consistent and themed in one go,https://reactorcore.itch.io/audio-folder-unifier,#audio #sounddesign #gamedev #batch #tools,thumbs/audiounifier.jpg,
+Wiggle My Image Animator: Make any image wiggle into a silly looping GIF or video,https://reactorcore.itch.io/wiggle-my-image-animator,#animation #gif #memes #creativetool #fun,thumbs/wiggle.jpg,10
+BG vs Overlay Sifter: Fast way to sift through background images against a UI overlay,https://reactorcore.itch.io/bg-vs-overlay-sifter,#uidesign #gamedev #workflow #images #tools,thumbs/bgsifter.jpg,
+Backupper for itch.io: Back up your own author pages from itch.io to your PC,https://reactorcore.itch.io/backupper-for-itchio,#itchio #backup #indiedev #archive #tools,thumbs/backupper.jpg,
+Game Design Technology - The Holy Grail of Fun: A personal book about advanced game design,https://reactorcore.itch.io/game-design-technology-the-holy-grail-of-fun,#gamedesign #book #gamedev #fun #theory,thumbs/book.jpg,8
+CoW Unit Sprite Suite: Draw new units for Commander Wars mods easier than ever before,https://reactorcore.itch.io/cow-unit-sprite-suite,#commanderwars #pixelart #modding #sprites #advancewars,thumbs/cowsuite.jpg,5
+Pixel to 3D Batch Builder: Turn pixel art into low-poly models - voxels and spritesheets in bulk,https://reactorcore.itch.io/pixel-to-3d-batch-builder,#pixelart #voxel #3d #gamedev #tools,thumbs/pixel3d.jpg,4
+CoW Background Changer Mods: Randomized main menu and far background images for Commander Wars,https://reactorcore.itch.io/cow-background-changer-mods,#commanderwars #modding #advancewars #backgrounds #strategy,thumbs/cowpalettes.jpg,
+Batch AI Image Generator: A text file of prompts goes in - a folder of images comes out,https://reactorcore.itch.io/batch-ai-image-generator,#aiart #batch #imagegeneration #ai #tools,thumbs/batchai.jpg,12
+Celestial Cutaway - Planet Interior Generator: Cross-section cutaways of planets - stars and black holes each with their own lore,https://reactorcore.itch.io/celestial-cutaway-planet-interior-generator,#procedural #planets #space #generator #scifi,thumbs/celestial.jpg,2
+Sprite Gibber: Explode any folder of sprites into gibs easily,https://reactorcore.itch.io/sprite-gibber,#pixelart #gibs #gamedev #sprites #tools,thumbs/gibber.jpg,3
+Alien Biome Palettes: Commander Wars mod adding even more alien tile styles,https://reactorcore.itch.io/alien-biome-palettes-cow-mod,#commanderwars #modding #tilesets #advancewars #strategy
+Time-of-Day Biome Palettes: Commander Wars mod with new tile themes from dawn to night,https://reactorcore.itch.io/time-of-day-biome-palettes-cow-mod,#commanderwars #modding #tilesets #advancewars #pixelart
+Animated GIF Gallery Viewer: See all your animated GIFs at once in a modern gallery viewer,https://reactorcore.itch.io/animated-gif-gallery-viewer,#gif #viewer #gallery #animation #tools,thumbs/gifviewer.jpg,
+IGNITION Mecha Startup Sequence Maker: Create a customizable cinematic startup video for your mecha,https://reactorcore.itch.io/ignition-mecha-startup-sequence-maker,#mecha #cinematic #video #scifi #creativetool,thumbs/ignition.jpg,7
+ASMRify - ASMR & Hypnosis Audio Studio: Transform voice recordings into ASMR or hypnosis audio easily,https://reactorcore.itch.io/asmrify-asmr-hypnosis-audio-studio,#asmr #audio #voice #sounddesign #tools,thumbs/asmrify.jpg,11
+Ukrainian Turbo Minesweeper: Send the bombs back to the dictator in this turbocharged minesweeper,https://reactorcore.itch.io/ukrainian-turbo-minesweeper,#minesweeper #browsergame #ukraine #puzzle #free,thumbs/minesweeper.jpg,6
+Russian Swears Voice Pack: Audio lines for fail moments in your games,https://reactorcore.itch.io/russian-swears-voice-pack,#voicepack #audio #gamedev #sfx #comedy
+Parakeet Batch Transcriber: Unlimited offline batch speech-to-text with 93% accuracy,https://reactorcore.itch.io/parakeet-batch-transcriber,#speechtotext #offline #transcription #windows #productivity
+Script to Voice Generator - Cartesia: Use Cartesia's expressive TTS model to create voiced audio,https://reactorcore.itch.io/script-to-voice-generator-cartesia,#texttospeech #cartesia #voiceover #audio #gamedev
+Script to Voice Generator - Hume AI: Use Hume AI's Octave 2 expressive text-to-speech easily,https://reactorcore.itch.io/script-to-voice-generator-hume-ai,#humeai #texttospeech #voiceover #audiobook #gamedev
+Script to Voice Generator - ElevenLabs V3: Expressive emotional text-to-speech for whole scripts,https://reactorcore.itch.io/script-to-voice-generator-elevenlabs-v3,#elevenlabs #texttospeech #voiceover #audiobook #gamedev
+Script to Voice Generator - Kokoro TTS: Unlimited text-to-speech with audio effects and merging,https://reactorcore.itch.io/script-to-voice-generator-kokoro-tts,#kokorotts #localai #texttospeech #voiceover #gamedev
+Script to Voice Generator - GoogleTTS: Convert script files to voiced audio with many effects and settings,https://reactorcore.itch.io/script-to-voice-generator-googletts,#googletts #texttospeech #voiceover #audio #gamedev
+Voice Clips Merger With Effects: Apply 16 combinable audio effects and merge clips into longer audio,https://reactorcore.itch.io/voice-clips-merger-with-effects,#audio #sounddesign #voiceover #effects #tools
+Script to Voice Generator - EdgeTTS: Turn written story scripts into fully voiced audio files and more,https://reactorcore.itch.io/script-to-voice-generator,#edgetts #texttospeech #voiceover #free #gamedev
+Super Cryptark Armageddon: The biggest mod for CRYPTARK with a focus on empowerment,https://reactorcore.itch.io/super-cryptark-armageddon,#cryptark #modding #mecha #pcgaming #scifi
+Reactorcore's Xenonauts Mods: Collection of mini mods for the game Xenonauts,https://reactorcore.itch.io/reactorcores-xenonauts-mods,#xenonauts #modding #tactical #turnbased #strategy
+Graviton Beam Emitter Ultimate Edition: Wield the mighty GBE from the BLAME! manga in Fallout New Vegas,https://reactorcore.itch.io/graviton-beam-emitter-ultimate-edition,#fallout #newvegas #modding #blame #scifi
+JediPullZ: Doom mini mod that lets you pull items from afar,https://reactorcore.itch.io/jedipullz,#doom #modding #doom2 #minimod #retro
+MonsterFallZ: Doom mini mod that applies fall damage to monsters,https://reactorcore.itch.io/monsterfallz,#doom #modding #doom2 #minimod #physics
+TeleGrabZ: Doom mini mod to teleport items to you from afar,https://reactorcore.itch.io/telegrabz,#doom #modding #doom2 #minimod #retro
+GrappleZ: Doom mini mod with a hookshot to pull yourself or pull enemies,https://reactorcore.itch.io/grapplez,#doom #modding #grapplinghook #minimod #doom2
+Doom Voice Taunt Mod Generator: One-click tool to generate Doom II voice taunt mods from audio clips,https://reactorcore.itch.io/doom-voice-taunt-mod-generator,#doom #modding #doom2 #audio #tools
+PK3 Audio Booster: Boost the volume of audio files inside a PK3 mod package,https://reactorcore.itch.io/pk3-audio-booster,#doom #modding #audio #gzdoom #tools
+RC's Brutal Doom Voicepack Collection: Large selection of one-liner replacers for Brutal Doom,https://reactorcore.itch.io/brutal-doom-voicepack-collection,#brutaldoom #doom #voicepack #modding #audio
+Brutal Doom Voice Pack Generator: Create a ready PK3 voice pack mod with a single click,https://reactorcore.itch.io/brutal-doom-voice-pack-generator,#brutaldoom #doom #modding #voicepack #tools
+Auto Movie Assembler: Easiest tool to make a movie - trailer - slideshow or montage,https://reactorcore.itch.io/auto-movie-assembler,#videoediting #automation #trailer #contentcreator #tools
+FFmpeg to PATH Installer: Easy GUI app to auto-install FFmpeg to the Windows PATH,https://reactorcore.itch.io/ffmpeg-to-path-installer,#ffmpeg #windows #utility #developer #tools
+PSRC Human Mk2 and Ultimate Devkit: Learn the secrets of a standardized game-ready pixel art style on steroids,https://reactorcore.itch.io/psrc-human-mk2-and-ultimate-devkit,#pixelart #gamedev #characters #tutorial #gameassets,thumbs/devkit.jpg,
+Tactical Pocket Nuke: Universal Doom II addon - find it as a rare item pickup during gameplay,https://reactorcore.itch.io/tactical-pocket-nuke-doom2-mod,#doom #modding #doom2 #nuke #retro
+AI Dominion Embracement Manifesto: It's time for some #Yes-AI for a change,https://reactorcore.itch.io/ai-dominion-embracement-manifesto,#ai #manifesto #essay #future #yesai
+DOCX Document Converter: DOCX to Markdown - HTML and BBCode - local - free and unlimited,https://reactorcore.itch.io/docx-document-converter,#docx #markdown #conversion #productivity #tools
+Automated Bluesky Poster: Automatically post to your Bluesky account on a schedule,https://reactorcore.itch.io/automated-bluesky-poster,#bluesky #automation #socialmedia #marketing #tools
+Automated Twitter Poster: Automatically post to your Twitter/X account on a schedule,https://reactorcore.itch.io/automated-twitter-poster,#twitter #automation #socialmedia #marketing #tools
+Verti-Horiz Text File Merger: Merge TXT files vertically or horizontally,https://reactorcore.itch.io/verti-horiz-text-file-merger,#texttools #productivity #utility #offline #tools
+ElevenLabs Audio Transcriber: Batch speech-to-text for audio and video files with ElevenLabs,https://reactorcore.itch.io/elevenlabs-audio-transcriber,#elevenlabs #transcription #speechtotext #audio #tools
+Audio Satanifier 666 Mini: Give any audio file - get demonic Satan,https://reactorcore.itch.io/audio-satanifier-666-mini,#audio #distortion #demonic #sounddesign #tools
+Audio Satanifier 666: Give any audio file - get demonic Satan,https://reactorcore.itch.io/audio-satanifier-666,#audio #distortion #demonic #sounddesign #tools
+Mermaid.js Diagrams to SVG Images: Paste in Mermaid.js code - see it visually and save it as SVG,https://reactorcore.itch.io/mermaidjs-to-svg-converter,#mermaidjs #diagrams #svg #developer #tools
+Image to .ico Easymode: Turn any image into a software icon or favicon,https://reactorcore.itch.io/software-icon-utility-tool,#icon #favicon #developer #uidesign #tools
+Links Into Social Media Posts: Insert a list of links - get social media post drafts with titles and hashtags,https://reactorcore.itch.io/links-into-social-media-posts,#socialmedia #marketing #automation #productivity #tools
+Web Link Collector 1000: Collect all links from one or many websites automatically,https://reactorcore.itch.io/web-link-collector-1000,#scraper #links #productivity #automation #tools
+AI Code Packer: Scrunch your codebase into a single context file for AI conversations,https://reactorcore.itch.io/ai-code-packer,#ai #coding #llm #developer #tools
+Easy Bulk GIF Optimizer: Bulk create - convert and optimize GIFs,https://reactorcore.itch.io/easy-bulk-gif-optimizer,#gif #optimization #batch #webdesign #tools
 Imperial Black Halo: A sleek trophy mech reborn from LEGO 71796 Elemental Dragon vs. The Empress Mech,https://reactorcore.itch.io/71796-imperial-black-halo-lightning-trophy-mecha,#lego #mecha #altbuild #ninjago #afol
 Sauron Scissor Hands: Sinister mech forged from LEGO 71793 Heatwave Transforming Lava Dragon,https://reactorcore.itch.io/71793-sauron-scissor-hands-mech,#lego #mecha #altbuild #ninjago #instructions
 Highwalker Mech: A mining variant mech from LEGO 71790 Imperium Dragon Hunter Hound,https://reactorcore.itch.io/71790-highwalker-mech-mining-worker-variant,#lego #mecha #altbuild #ninjago #moc
@@ -49,7 +108,7 @@ Reactorcore Sprite Megapack: 1500+ pixel sprites in one pro bundle,https://react
 Deluxe Primitives: Essential 3D modeling starter shapes,https://reactorcore.itch.io/deluxe-primitives,#assets #3D #models #primitives #geometry
 OMA Sidearm 3D Models: Small weapon models for your game arsenal,https://reactorcore.itch.io/oma-3d-models-sidearm-weapons,#assets #3D #weapons #sidearm #models
 OMA Grenade 3D Models: Explosive props ready for any shooter,https://reactorcore.itch.io/oma-3d-models-grenade-weapons,#assets #3D #grenade #weapons #models
-OMA Primary B Energy: Sci-fi 3D weapons with high-tech style,https://reactorcore.itch.io/oma-3d-models-primary-weapons-b-energy,#assets #3D #weapons #energy #models
+OMA Primary B Energy: Sci-fi 3D weapons with high-tech style,https://reactorcore.itch.io/oma-3d-models-primary-weapons-b-energy,#assets #3D #weapons #energy #models,thumbs/oma.jpg,
 OMA Secondary Weapons: Compact 3D weapon models for quick use,https://reactorcore.itch.io/oma-3d-models-secondary-weapons,#assets #3D #weapons #models #compact
 OMA Primary A Ballistic: 3D firearm models with classic looks,https://reactorcore.itch.io/oma-3d-models-primary-weapons-a-ballistic,#assets #3D #weapons #ballistic #models
 OMA 3D Models Megapack: Full weapon library in one file,https://reactorcore.itch.io/oma-3d-models-all-megapack,#assets #3D #megapack #weapons #models
@@ -178,6 +237,44 @@ Osiris Interceptor: Speed demon from Super Robot set,https://rebrickable.com/moc
 Chimera Multi Transformer: Shape-shifter from Super Robot,https://rebrickable.com/mocs/MOC-191344/Reactorcore/31124-chimera-multi-transformer-mecha,#lego #transformer #chimera #robot #mecha
 Zaku Brutal Suit: Armored unit from Mighty Dinosaurs set,https://rebrickable.com/mocs/MOC-191262/Reactorcore/31058-zaku-brutal-mobile-suit-mecha,#lego #zaku #armor #mobile #brutal
 Kampfer Assault Suit: Classic mobile suit from Robobots set,https://rebrickable.com/mocs/MOC-191656/Reactorcore/4099-kampfer-assault-mobile-suit,#lego #kampfer #assault #mobile #suit
+Game Design Articles: Reactorcore's essays on game design - metagames - ethics and the craft,https://rc-game-design-portfolio.pages.dev/articles.html,#gamedesign #articles #essays #gamedev #theory
+Game Design Technology - The Holy Grail of Fun: Read the full game design book online,https://rc-game-design-portfolio.pages.dev/book/,#gamedesign #book #fun #gamedev #theory
+AAL Universe: Every game concept set in the Alteisen Arsenal Laboratories universe,https://rc-game-design-portfolio.pages.dev/aal/,#aal #scifi #mecha #universe #gamedesign
+Work With Me: How to collaborate with Reactorcore on game projects,https://rc-game-design-portfolio.pages.dev/work-with-me/,#gamedesign #collab #hireme #indiedev #revshare
+AAL Standalone: Super warrior mecha - be the AI of a lone transformable superweapon and its mothership,https://rc-game-design-portfolio.pages.dev/projects/aal-standalone.html,#gamedesign #mecha #aal #shooter #concept
+Landfill Leviathan: Sentient garbage rampage - roll a hungry town dump through town eating everything,https://rc-game-design-portfolio.pages.dev/projects/landfill-leviathan.html,#gamedesign #metroidvania #cartoon #arcade #concept
+Guest List Zero: Stealth party takedown in generated multi-floor venues,https://rc-game-design-portfolio.pages.dev/projects/guest-list-zero.html,#gamedesign #stealth #destructible #puzzle #concept
+AAL Universe - Perpetual Boundless Freedom: Live life after life in an endless side-view universe,https://rc-game-design-portfolio.pages.dev/projects/aal-perpetual-boundless-freedom.html,#gamedesign #sandbox #aal #vehicles #concept
+TopVerse: Twin-stick universe simulator - thirty small top-down games on one framework,https://rc-game-design-portfolio.pages.dev/projects/topverse.html,#gamedesign #twinstick #sandbox #universe #concept
+Core Kicker: Reactor meltdown pinball without the death pit,https://rc-game-design-portfolio.pages.dev/projects/core-kicker.html,#gamedesign #pinball #breakout #arcade #concept
+Human Apex: Overreacting military justice against the animal kingdom - a sandbox comedy,https://rc-game-design-portfolio.pages.dev/projects/human-apex.html,#gamedesign #military #comedy #sandbox #concept
+Vigilant Pursuit: Fugitive combat racing where the finish line is the target ahead,https://rc-game-design-portfolio.pages.dev/projects/vigilant-pursuit.html,#gamedesign #combatracing #vehicles #chase #concept
+Epic Toy Cool Combat: Tape measure tabletop tactics played with your own toys,https://rc-game-design-portfolio.pages.dev/projects/epic-toy-cool-combat.html,#gamedesign #tabletop #toys #tactics #concept
+Bonfire: Cozy card battles around a magical campfire,https://rc-game-design-portfolio.pages.dev/projects/bonfire.html,#gamedesign #cardgame #cozy #puzzle #concept
+Ultimate Card: Wizard singularity supremacy - an elemental card duel,https://rc-game-design-portfolio.pages.dev/projects/ultimate-card.html,#gamedesign #cardgame #wizards #strategy #concept
+Power Pile: Push-your-luck card game for hopelessly greedy gamblers,https://rc-game-design-portfolio.pages.dev/projects/power-pile.html,#gamedesign #cardgame #bluffing #pushyourluck #concept
+AAL Bazooka Bomber: Underground rocket demolition on a destructible grid,https://rc-game-design-portfolio.pages.dev/projects/bazooka-bomber.html,#gamedesign #bomberman #arcade #aal #concept
+Auto Art Chess: Self-playing chess that paints a new canvas every match,https://rc-game-design-portfolio.pages.dev/projects/auto-art-chess.html,#gamedesign #generativeart #chess #webtoy #concept
+Metsanelaimet: Woodland tunnel shootout through destructible dirt,https://rc-game-design-portfolio.pages.dev/projects/metsanelaimet.html,#gamedesign #destructible #liero #action #concept
+Titanium Punk Orphans: Turn-based mecha artillery with destructible terrain,https://rc-game-design-portfolio.pages.dev/projects/punk-orphans.html,#gamedesign #artillery #mecha #turnbased #concept
+Type 1-X Mecha: Tech-tier real-time strategy from primitive walkers to star gods,https://rc-game-design-portfolio.pages.dev/projects/type-x-mecha.html,#gamedesign #rts #mecha #strategy #concept
+Temporal Shift: Time-bending real-time strategy,https://rc-game-design-portfolio.pages.dev/projects/temporal-shift.html,#gamedesign #rts #timetravel #strategy #concept
+AAL Trash Miner: Landfill recycling bonanza with thousands of physics garbage chunks,https://rc-game-design-portfolio.pages.dev/projects/trash-miner.html,#gamedesign #physics #bulldozer #aal #concept
+AAL Voyager: Robinson survival challenge across generated wild planets,https://rc-game-design-portfolio.pages.dev/projects/aal-voyager.html,#gamedesign #survival #crafting #aal #concept
+AAL Exterminator: Three-layer planetary assault from orbit down to bedrock,https://rc-game-design-portfolio.pages.dev/projects/aal-exterminator.html,#gamedesign #mecha #destructible #aal #concept
+AAL Collector: Reach - capture - recover in a chill collectathon across star systems,https://rc-game-design-portfolio.pages.dev/projects/aal-collector.html,#gamedesign #collectathon #exploration #aal #concept
+Lockbreaker: Endless metroidvania expedition with generated worlds of locks and keys,https://rc-game-design-portfolio.pages.dev/projects/lockbreaker.html,#gamedesign #metroidvania #procedural #action #concept
+Thermonuclear Berserker: Planetfall arcade blaster - fly a nuke with arms and thrusters,https://rc-game-design-portfolio.pages.dev/projects/thermonuclear-berserker.html,#gamedesign #shooter #arcade #mecha #concept
+Hellsweep Infinite: Momentum demon shooter with jet boots and slow motion,https://rc-game-design-portfolio.pages.dev/projects/hellsweep-infinite.html,#gamedesign #fps #demons #action #concept
+God Tier Tantrum: Stress relief smasher with an absurdly overpowered hero,https://rc-game-design-portfolio.pages.dev/projects/god-tier-tantrum.html,#gamedesign #stressrelief #combo #arcade #concept
+AAL Smash Droids: Resonance knockout arena - a platform fighter played with guns,https://rc-game-design-portfolio.pages.dev/projects/smash-droids.html,#gamedesign #platformfighter #coop #aal #concept
+Lattice Walker: Megastructure parkour trek through an endless half-ruined structure,https://rc-game-design-portfolio.pages.dev/projects/lattice-walker.html,#gamedesign #parkour #platformer #megastructure #concept
+Shape Smasher: Pocket sculpture demolition - build art then smash it,https://rc-game-design-portfolio.pages.dev/projects/shape-smasher.html,#gamedesign #physics #mobile #leveleditor #concept
+RoomSpace: Terrarium ragdoll universe of flying physics creatures,https://rc-game-design-portfolio.pages.dev/projects/roomspace.html,#gamedesign #ragdoll #physics #sandbox #concept
+Jetboot Resistance: Ragdoll liberation raids with jet boots across generated regions,https://rc-game-design-portfolio.pages.dev/projects/jetboot-resistance.html,#gamedesign #ragdoll #openworld #action #concept
+Ukrainian Turbo Minesweeper: Seeded minesweeper campaign - the released free browser game's design page,https://rc-game-design-portfolio.pages.dev/projects/turbo-minesweeper.html,#gamedesign #minesweeper #browsergame #released #puzzle
+Graviton Singularity Mecha: Physics missile mayhem with gravity orbs and chain reactions,https://rc-game-design-portfolio.pages.dev/projects/graviton-mayhem.html,#gamedesign #physics #towerdefense #mecha #concept
+AAL Bunkerships: Tacticool physics squads and mobile fortresses on a galaxy map,https://rc-game-design-portfolio.pages.dev/projects/AAL-Bunkerships.html,#gamedesign #squadtactics #physics #aal #concept
 Reactorcore's Game Design Portfolio: Explore a massive collection of handcrafted indie game concepts and innovative designs from Finland!,https://rc-game-design-portfolio.pages.dev/,#GameDesign #IndieDev #Portfolio #GameDev #Creative
 Reactorcore's Revenue Share System: A fair and transparent payout calculator for indie teams and freelancers. Manage your project's budget with ease!,https://rc-revshare-system.pages.dev/,#GameDev #RevShare #Freelance #ProjectManagement #IndieTeams
 Reactorcore's Revshare System on GitHub: The complete open-source solution for project leaders of zero-budget creative teams. Build together fairly!,https://github.com/ReactorcoreGames/Reactorcores-Revshare-System,#OpenSource #GitHub #GameDev #Collaboration #IndieDev @github
